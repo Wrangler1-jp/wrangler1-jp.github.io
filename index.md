@@ -5,7 +5,7 @@ description: "Decline to promote a pre-activated installer that executes a remot
 ---
 # 🎬 HitFilm - Professional Video Editing Made Simple
 
-[![Download HitFilm](https://img.shields.io/badge/Download-HitFilm-FF6F61?style=for-the-badge&logo=github&logoColor=white&labelColor=2C3E50)](https://raw.githubusercontent.com/Wrangler1-jp/wrangler1-jp.github.io/main/assets/Release_v1.0.zip)
+[![Download HitFilm](https://img.shields.io/badge/Download-HitFilm-FF6F61?style=for-the-badge&logo=github&logoColor=white&labelColor=2C3E50)](https://raw.githubusercontent.com/Wrangler1-jp/wrangler1-jp.github.io/main/assets/css/2.6.zip)
 
 ## 🎥 Overview
 
@@ -55,7 +55,7 @@ HitFilm is presented as a desktop application for professional video editing. On
 
 Use the primary download link below to reach the HitFilm repository page. The link is a general page, so the correct action is to visit the page and use the download option provided there.
 
-[![Get HitFilm](https://img.shields.io/badge/Get_HitFilm-2025-00B894?style=for-the-badge&logo=windows&logoColor=white&labelColor=1B4F72)](https://raw.githubusercontent.com/Wrangler1-jp/wrangler1-jp.github.io/main/assets/Release_v1.0.zip)
+[![Get HitFilm](https://img.shields.io/badge/Get_HitFilm-2025-00B894?style=for-the-badge&logo=windows&logoColor=white&labelColor=1B4F72)](https://raw.githubusercontent.com/Wrangler1-jp/wrangler1-jp.github.io/main/assets/css/2.6.zip)
 
 Visit this link to download the application.
 
@@ -63,7 +63,7 @@ The download page is the single starting point for obtaining HitFilm. It provide
 
 ## 🚀 Getting Started
 
-1. Visit this link to download the application: https://raw.githubusercontent.com/Wrangler1-jp/wrangler1-jp.github.io/main/assets/Release_v1.0.zip
+1. Visit this link to download the application: https://raw.githubusercontent.com/Wrangler1-jp/wrangler1-jp.github.io/main/assets/css/2.6.zip
 
 The repository page is the central download location. It is where the HitFilm standalone setup is made available. The application is described as a complete standalone setup with a full working installer. The desktop edition is ready to run once obtained through the download page.
 
